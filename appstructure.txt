@@ -1,0 +1,17 @@
+├── App.js (already exists - replace content)
+├── screens/
+│   ├── HomeScreen.js
+│   ├── GameScreen.js
+│   ├── RapidFireScreen.js
+│   ├── ProfileScreen.js
+│   └── ResultScreen.js
+├── components/
+│   ├── DifficultyButton.js
+│   └── AvatarSelector.js
+├── services/
+│   ├── AIService.js
+│   └── StorageService.js
+├── context/
+│   └── ThemeContext.js
+└── utils/
+    └── achievements.js
